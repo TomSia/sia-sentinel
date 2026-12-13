@@ -99,3 +99,4 @@ supabase/migrations/  Schema, row level security, column-level grants
 4. Score trend chart and a scheduled monthly report email
 5. Background queue (Inngest or Trigger.dev) once you have more than about 100 domains
 6. Terms of service and privacy policy covering the NZ Privacy Act 2020
+# sia-sentinel
